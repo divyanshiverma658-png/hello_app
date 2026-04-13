@@ -4,17 +4,22 @@ public class helloapp {
 
     public static void main(String[] args) {
 
-        String names;
+        StringBuilder names = new StringBuilder();
 
-        // Check if arguments are provided
-        if (args.length > 0) {
-            // Join all names with comma and space
-            names = String.join(", ", args);
+        // Check if no arguments are provided
+        if (args.length == 0) {
+            names.append("World");
         } else {
-            names = "World"; // Default value
+            // Use enhanced for loop to iterate through names
+            for (String name : args) {
+                if (names.length() > 0) {
+                    names.append(", ");
+                }
+                names.append(name);
+            }
         }
 
-        // Display greeting
-        System.out.println("Hello, " + names + "!");
+        // Print greeting
+        System.out.println("Hello, " + names.toString() + "!");
     }
 }
