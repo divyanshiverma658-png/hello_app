@@ -4,12 +4,16 @@ public class helloapp {
 
     public static void main(String[] args) {
 
-        // Check if user provided a name
+        String name;
+
+        // Check if argument is provided
         if (args.length > 0) {
-            String name = args[0];
-            System.out.println("Hello, " + name + "!");
+            name = args[0];
         } else {
-            System.out.println("Hello, Guest!");
+            name = "World"; // Default value
         }
+
+        // Print greeting
+        System.out.println("Hello, " + name + "!");
     }
 }
