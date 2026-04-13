@@ -2,12 +2,14 @@ package org.example;
 
 public class helloapp {
 
-// HelloApp.java
-
-
-
     public static void main(String[] args) {
-        // Print message to console
-        System.out.println("Hello World");
+
+        // Check if user provided a name
+        if (args.length > 0) {
+            String name = args[0];
+            System.out.println("Hello, " + name + "!");
+        } else {
+            System.out.println("Hello, Guest!");
+        }
     }
 }
