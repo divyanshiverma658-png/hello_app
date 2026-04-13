@@ -4,16 +4,17 @@ public class helloapp {
 
     public static void main(String[] args) {
 
-        String name;
+        String names;
 
-        // Check if argument is provided
+        // Check if arguments are provided
         if (args.length > 0) {
-            name = args[0];
+            // Join all names with comma and space
+            names = String.join(", ", args);
         } else {
-            name = "World"; // Default value
+            names = "World"; // Default value
         }
 
-        // Print greeting
-        System.out.println("Hello, " + name + "!");
+        // Display greeting
+        System.out.println("Hello, " + names + "!");
     }
 }
